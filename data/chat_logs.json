@@ -1,0 +1,32 @@
+[
+    {
+        "timestamp": "2025-12-17T04:59:42.224148",
+        "text": "Test message",
+        "emotion": "neutral",
+        "confidence": 0.99
+    },
+    {
+        "timestamp": "2025-12-17T05:06:39.833355",
+        "text": "hey",
+        "emotion": "neutral",
+        "confidence": 0.805
+    },
+    {
+        "timestamp": "2025-12-17T05:06:51.470683",
+        "text": "i wanna cry",
+        "emotion": "sadness",
+        "confidence": 0.993
+    },
+    {
+        "timestamp": "2025-12-17T05:06:58.637367",
+        "text": "yes sure",
+        "emotion": "neutral",
+        "confidence": 0.836
+    },
+    {
+        "timestamp": "2025-12-17T05:07:09.161482",
+        "text": "my friend died in an accident",
+        "emotion": "sadness",
+        "confidence": 0.977
+    }
+]
